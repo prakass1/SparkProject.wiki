@@ -1,4 +1,4 @@
-# Task: The task of the project involves exploring usages of  Apache Spark and GraphX
+# Task: Project involves exploring usages of  Apache Spark and GraphX
 
 The repository contains a complete documentation of the project implemented in documentation section:
 
